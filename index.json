@@ -2,12 +2,12 @@
  "schema": "civic-perks.osm-places/country/2/index",
  "country": {
   "iso": "SD",
-  "name": "SD"
+  "name": "Sudan"
  },
  "at": "2026-12-09T16:38:52Z",
  "source": "OpenStreetMap, Geofabrik extract",
  "license": "ODbL-1.0",
- "attribution": "\u00a9 OpenStreetMap contributors",
+ "attribution": "© OpenStreetMap contributors",
  "count": 46005,
  "parts": [
   {
